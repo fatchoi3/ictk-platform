@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light dark;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  
+}
+
+
+body {
+  margin: 0;
+}
+
+#root {
+  min-height :100svh;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));

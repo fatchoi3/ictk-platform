@@ -1,0 +1,11 @@
+# k8s/configmap.yaml
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: ictk-config
+  namespace: ictk-platform
+data:
+  DB_HOST: mysql-service
+  DB_PORT: "3306"
+  DB_NAME: ictk_db
+  BACKEND_URL: http://backend-service:8080
